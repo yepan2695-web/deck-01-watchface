@@ -18,7 +18,18 @@
       }
     ]
   },
-  "links": [],
+  "links": [
+    {
+      "title": "廿八小红书",
+      "url": "https://xhslink.cn/o/7dvpyoiTOy2",
+      "icon": "chat"
+    },
+    {
+      "title": "Deck 01 设计视频",
+      "url": "https://xhslink.cn/o/5E01Lwb444K",
+      "icon": "link-simple"
+    }
+  ],
   "downloads": {
     "xmb11nfc": {
       "version": "1.1.0",
