@@ -1,16 +1,16 @@
 {
   "item": {
-    "id": "979826932167",
+    "id": "979813281219",
     "restype": "watchface",
     "name": "Deck 01",
     "description": "复古滑板主题表盘。奶油色板面搭配黑色印刷底纹，机械手托起软盘，黄底红字铭牌显示时间。亮屏显示日期、步数、心率与电量，息屏保留机械手线稿和时间日期。当前资源包适配小米手环 11 NFC 版。",
     "preview": [
+      "media/deck-preview-poster.webp",
       "media/deck-preview-on.png",
-      "media/deck-preview-aod.png",
-      "media/deck-preview-poster.webp"
+      "media/deck-preview-aod.png"
     ],
-    "icon": "media/deck-icon.webp",
-    "cover": "media/deck-cover.png",
+    "icon": "media/Deck-01-Skate-Icon.webp",
+    "cover": "media/Deck-01-Skate-Cover.webp",
     "author": [
       {
         "name": "ymuye61",
@@ -33,7 +33,7 @@
   "downloads": {
     "xmb11nfc": {
       "version": "1.1.0",
-      "file_name": "downloads/Deck-01-Band11-NFC.bin",
+      "file_name": "downloads/Deck-01 Floppy-Band11-v1.bin",
       "versionCode": 65792
     }
   },
